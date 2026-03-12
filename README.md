@@ -9,7 +9,7 @@
 - **Голосовой ввод**: Web Speech API
 
 ## Демо
-🔗 [Открыть приложение](https://your-app.vercel.app)
+🔗 [Открыть приложение](https://ai-chat-test-comp.vercel.app/)
 
 ## Запуск локально
 
